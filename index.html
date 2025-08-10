@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/3d39e76392.js" crossorigin="anonymous"></script>     
+  <link rel="stylesheet" href="assets/css/estilos.css" />  
+  <title>Turismo Cristian</title>
+</head>
+<body>
+<div class="app">
+  <input type="checkbox" id="nav-toggle" hidden>
+  <header>
+    <strong>Turismo Cristian</strong>
+    <label for="nav-toggle">☰</label>
+  </header>
+  <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+
+  <nav>
+    <a href="#galeria" onclick="this.ownerDocument.getElementById('nav-toggle').checked=false">Galería</a>
+    <a href="#quienes" onclick="this.ownerDocument.getElementById('nav-toggle').checked=false">Quiénes somos</a>
+    <a href="#contacto" onclick="this.ownerDocument.getElementById('nav-toggle').checked=false">Contacto</a>
+  </nav>
+
+  <main>
+      <section id="galeria">
+        <h2>Galería de imágenes</h2>
+        <div class="gallery-grid">
+          <div class="card"><img src="assets/img/1.jpeg" alt=""></div>
+          <div class="card"><img src="assets/img/5.jpeg" alt=""></div>
+          <div class="card"><img src="assets/img/2.jpeg" alt=""></div>
+          <div class="card"><img src="assets/img/4.jpeg" alt=""></div>
+          <div class="card"><img src="assets/img/3.jpeg" alt=""></div>
+          <div class="card"><img src="assets/img/6.jpeg" alt=""></div>
+        </div>
+      </section>
+
+    <section id="quienes">
+      <div class="about-grid">
+        <div>
+          <div class="video-embed">
+            <iframe src="assets/img/7.mp4" title="Valle Nevado" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="about">
+          <h3>Sobre nosotros</h3>
+          <p>Explora uno de los mayores dominios esquiables de la Cordillera de Los Andes. Mejora tus habilidades y lleva la experiencia a otro nivel.</p>
+          <h3>Qué hacemos</h3>
+          <ul>
+            <li>Aprende a esquiar en nuestra escuela con instructores certificados, apasiónate con nuestro heliski, disfruta de una experiencia de compras en una de nuestras exclusivas tiendas, o simplemente relájate en nuestro spa y déjate consentir con un masaje excepcional.</li>
+            <li>ctualízate con las últimas novedades y noticias destacadas de la temporada en esta sección, especialmente creada para mantenerte informado acerca de los deportes de invierno y nuestra montaña.</li>
+            <li>Aprovecha los mejores centros de ski: El Colorado, Volcán Osorno y Pillán (Pucón). Disfruta la temporada con panoramas inolvidables: esquí, snowboard, vistas panorámicas y más en centros como El Colorado, Farellones, Valle Nevado, Portillo, y más . ¡Experiencias para todos los niveles y edades!</li>
+            <li>De junio a agosto es la mejor temporada para disfrutar la nieve en Chile. Desde la zona central hasta el sur, encontrarás centros con excelente infraestructura y paisajes únicos.</li>  
+            <li>El invierno en zonas cordilleranas tiene bajas temperaturas y nevadas frecuentes desde Santiago hasta la Patagonia. Ideal para deportes de nieve y escapadas de aventura o en familia.</li>
+          </ul>
+          <h3>Descarga la APP</h3>
+          <p>Clima, cámaras web, enlaces, apertura de pistas y más.</p>
+          <div class="socials">
+              <a href="#"><i class="fa-brands fa-google-play"></i>Google Play</a>
+              <a href="#"><i class="fa-brands fa-app-store"></i>App Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contact-grid">
+        <aside class="side-card">
+          <div class="contact-logo" aria-hidden="true">
+            <img src="assets/img/logo.png" alt="Turismo Cristian">
+          </div>
+          <div class="contact-info">
+            <h3>Información</h3>
+            <ul>
+              <li><span class="ico">📍</span> Av. Turismo 1234, Santiago, Chile</li>
+              <li><span class="ico">📞</span> +56 2 2345 6789</li>
+              <li><span class="ico">📱</span> +56 9 8765 4321</li>
+              <li><span class="ico">✉️</span> cpenaloz@turismochile.cl</li>
+              <li><span class="ico">⏰</span> Lun–Vie 9:00–18:00</li>
+            </ul>
+            <div class="socials">
+              <a href="#">📸 Instagram</a>
+              <a href="#">📘 Facebook</a>
+              <a href="#">🎵 TikTok</a>
+            </div>
+          </div>
+        </aside>
+        <form class="form">
+          <div class="field"><label>Nombre</label><input type="text" required></div>
+          <div class="field"><label>Correo</label><input type="email" required></div>
+          <div class="field"><label>Mensaje</label><textarea rows="4" required></textarea></div>
+          <button class="btn primary">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+      <small>© 2025 - Contacto: cpenaloz@turismochile.com | Síguenos en redes sociales <i class="fa-solid fa-envelope"></i> | <i class="fa fa-whatsapp" ></i>  </small>
+  </footer>
+</div>
+</body>
+</html>
